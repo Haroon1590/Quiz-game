@@ -1,0 +1,399 @@
+1
+What is the speed of light in a vacuum (in m/s)?
+a) 3 × 10^6
+b) 3 × 10^7
+c) 3 × 10^8
+d) 3 × 10^9
+3
+
+2
+Who developed the first successful polio vaccine?
+a) Louis Pasteur
+b) Alexander Fleming
+c) Jonas Salk
+d) Edward Jenner
+3
+
+3
+Which is the only non-metal that is a liquid at room temperature?
+a) Mercury
+b) Bromine
+c) Carbon
+d) Sulfur
+2
+
+4
+What year did the Berlin Wall fall?
+a) 1985
+b) 1989
+c) 1991
+d) 1995
+2
+
+5
+Which layer of Earth's atmosphere contains the ozone layer?
+a) Troposphere
+b) Stratosphere
+c) Mesosphere
+d) Thermosphere
+2
+
+6
+What is the only mammal capable of true flight?
+a) Flying Squirrel
+b) Bat
+c) Colugo
+d) Sugar Glider
+2
+
+7
+In which year did Albert Einstein publish his theory of general relativity?
+a) 1905
+b) 1915
+c) 1920
+d) 1935
+2
+
+8
+What is the rarest blood type in the world?
+a) AB Negative
+b) O Positive
+c) B Negative
+d) A Negative
+1
+
+9
+Which scientist proposed the heliocentric model of the solar system?
+a) Galileo Galilei
+b) Johannes Kepler
+c) Nicolaus Copernicus
+d) Isaac Newton
+3
+
+10
+How many moons does Jupiter have as of 2023?
+a) 79
+b) 82
+c) 85
+d) 95
+4
+
+11
+What is the scientific name for the Northern Lights?
+a) Aurora Australis
+b) Aurora Borealis
+c) Magnetosphere Lights
+d) Ionized Glow
+2
+
+12
+What was the first programming language?
+a) Fortran
+b) COBOL
+c) Assembly
+d) Plankalkül
+4
+
+13
+What is the SI unit of electric charge?
+a) Ampere
+b) Coulomb
+c) Joule
+d) Tesla
+2
+
+14
+Which treaty ended World War I?
+a) Treaty of Paris
+b) Treaty of Versailles
+c) Treaty of Ghent
+d) Treaty of Tordesillas
+2
+
+15
+What is the most abundant gas in the Sun?
+a) Helium
+b) Hydrogen
+c) Oxygen
+d) Carbon
+2
+
+16
+Who invented the World Wide Web?
+a) Tim Berners-Lee
+b) Alan Turing
+c) Vint Cerf
+d) John McCarthy
+1
+
+17
+What is the smallest prime number greater than 100?
+a) 101
+b) 103
+c) 107
+d) 109
+1
+
+18
+What is the approximate age of the universe?
+a) 4.5 billion years
+b) 10 billion years
+c) 13.8 billion years
+d) 20 billion years
+3
+
+19
+What is the densest naturally occurring element?
+a) Gold
+b) Platinum
+c) Iridium
+d) Osmium
+4
+
+20
+In which year was the first artificial satellite launched?
+a) 1955
+b) 1957
+c) 1961
+d) 1963
+2
+
+21
+What is the chemical name for table salt?
+a) Sodium Chloride
+b) Potassium Chloride
+c) Magnesium Sulfate
+d) Calcium Carbonate
+1
+
+22
+Who was the first woman in space?
+a) Sally Ride
+b) Valentina Tereshkova
+c) Mae Jemison
+d) Svetlana Savitskaya
+2
+
+23
+Which planet has the strongest gravity?
+a) Jupiter
+b) Saturn
+c) Neptune
+d) Earth
+1
+
+24
+Which is the deepest point in the ocean?
+a) Tonga Trench
+b) Mariana Trench
+c) Java Trench
+d) Puerto Rico Trench
+2
+
+25
+What is the main component of natural gas?
+a) Propane
+b) Butane
+c) Methane
+d) Ethane
+3
+
+26
+What is the largest volcano on Earth?
+a) Kilauea
+b) Mauna Loa
+c) Mount Etna
+d) Mount St. Helens
+2
+
+27
+How many chromosomes are in a human somatic cell?
+a) 22
+b) 23
+c) 44
+d) 46
+4
+
+28
+Which country has the most spoken languages?
+a) India
+b) Papua New Guinea
+c) China
+d) Nigeria
+2
+
+29
+Which is the oldest written language still in use?
+a) Latin
+b) Sanskrit
+c) Hebrew
+d) Chinese
+4
+
+30
+Who composed the *Four Seasons*?
+a) Mozart
+b) Beethoven
+c) Vivaldi
+d) Bach
+3
+
+31
+What type of galaxy is the Milky Way?
+a) Spiral
+b) Elliptical
+c) Irregular
+d) Barred Spiral
+4
+
+32
+Who discovered the electron?
+a) Niels Bohr
+b) Ernest Rutherford
+c) J.J. Thomson
+d) James Chadwick
+3
+
+33
+What was the first animal to orbit Earth?
+a) Monkey
+b) Dog
+c) Cat
+d) Mouse
+2
+
+34
+Which is the only country in the world to have a square flag?
+a) Switzerland
+b) Nepal
+c) Vatican City
+d) Liechtenstein
+3
+
+35
+What is the capital of Iceland?
+a) Nuuk
+b) Reykjavik
+c) Oslo
+d) Helsinki
+2
+
+36
+What is the primary function of red blood cells?
+a) Fighting infections
+b) Transporting oxygen
+c) Clotting blood
+d) Producing antibodies
+2
+
+37
+What is the unit of measurement for the intensity of sound?
+a) Hertz
+b) Decibel
+c) Pascal
+d) Watt
+2
+
+38
+Who wrote *The Origin of Species*?
+a) Charles Darwin
+b) Gregor Mendel
+c) Alfred Wallace
+d) Thomas Huxley
+1
+
+39
+What is the smallest particle of an element?
+a) Atom
+b) Molecule
+c) Proton
+d) Electron
+1
+
+40
+Which country produces the most coffee?
+a) Colombia
+b) Brazil
+c) Vietnam
+d) Ethiopia
+2
+
+41
+What does GPS stand for?
+a) Global Positioning System
+b) General Proximity System
+c) Geospatial Processing System
+d) Geographic Protocol System
+1
+
+42
+What type of star is the Sun?
+a) White Dwarf
+b) Red Giant
+c) Yellow Dwarf
+d) Neutron Star
+3
+
+43
+Who painted the *Girl with a Pearl Earring*?
+a) Vermeer
+b) Rembrandt
+c) Van Gogh
+d) Bosch
+1
+
+44
+What is the most abundant metal in Earth's crust?
+a) Iron
+b) Aluminum
+c) Copper
+d) Zinc
+2
+
+45
+What is the charge of an electron?
+a) Positive
+b) Negative
+c) Neutral
+d) Both positive and negative
+2
+
+46
+Who was the first Secretary-General of the United Nations?
+a) Dag Hammarskjöld
+b) Trygve Lie
+c) U Thant
+d) Kurt Waldheim
+2
+
+47
+Which ocean is the smallest?
+a) Pacific
+b) Atlantic
+c) Indian
+d) Arctic
+4
+
+48
+Which country was formerly known as Abyssinia?
+a) Ethiopia
+b) Sudan
+c) Somalia
+d) Eritrea
+1
+
+49
+Who discovered radioactivity?
+a) Henri Becquerel
+b) Marie Curie
+c) Wilhelm Roentgen
+d) Pierre Curie
+1
+
+50
+What is the tallest waterfall in the world?
+a) Niagara Falls
+b) Angel Falls
+c) Victoria Falls
+d) Iguazu Falls
+2

@@ -1,0 +1,350 @@
+1 
+What is the capital city of Canada?  
+a) Ottawa  
+b) Toronto  
+c) Vancouver  
+d) Montreal  
+1
+2
+Who wrote Romeo and Juliet?  
+a) William Wordsworth  
+b) Charles Dickens  
+c) William Shakespeare  
+d) George Orwell  
+3 
+3
+What is the chemical symbol for gold?  
+a) Ag  
+b) Au  
+c) Gd  
+d) Go  
+2 
+4
+In what year did World War II end?  
+a) 1942  
+b) 1945  
+c) 1948  
+d) 1950  
+2 
+5
+What is the largest planet in our solar system?  
+a) Earth  
+b) Saturn  
+c) Jupiter  
+d) Mars  
+3 
+6
+Which country is known as the Land of the Rising Sun?  
+a) Japan  
+b) China  
+c) South Korea  
+d) Thailand  
+1 
+7
+Who painted the *Mona Lisa*?  
+a) Vincent van Gogh  
+b) Michelangelo  
+c) Leonardo da Vinci  
+d) Pablo Picasso  
+3 
+8
+What is the freezing point of water in Celsius?  
+a) 100°C  
+b) 0°C  
+c) 50°C  
+d) -10°C  
+2 
+9
+How many continents are there on Earth?  
+a) 5  
+b) 6  
+c) 7  
+d) 8  
+3 
+10
+What is the square root of 144?  
+a) 10  
+b) 11  
+c) 12  
+d) 14  
+3 
+11
+Who discovered penicillin?  
+a) Marie Curie  
+b) Alexander Fleming  
+c) Louis Pasteur  
+d) Joseph Lister  
+2 
+12
+Which is the longest river in the world?  
+a) Amazon  
+b) Nile  
+c) Yangtze  
+d) Mississippi  
+2 
+13
+What is the national language of Brazil?  
+a) Spanish  
+b) Portuguese  
+c) French  
+d) Italian  
+2 
+14
+What is the main ingredient in guacamole?  
+a) Tomato  
+b) Onion  
+c) Avocado  
+d) Cucumber  
+3 
+15
+Who was the first President of the United States?  
+a) Abraham Lincoln  
+b) Thomas Jefferson  
+c) George Washington  
+d) John Adams  
+3 
+16
+What is the name of the process plants use to convert sunlight into energy?  
+a) Respiration  
+b) Photosynthesis  
+c) Fermentation  
+d) Transpiration  
+2 
+17
+How many legs does a spider have?  
+a) 6  
+b) 8  
+c) 10  
+d) 12  
+2 
+18
+Which planet is known as the Red Planet?  
+a) Venus  
+b) Mars  
+c) Saturn  
+d) Mercury  
+2 
+19
+What is the hardest natural substance on Earth?  
+a) Steel  
+b) Diamond  
+c) Graphite  
+d) Quartz  
+2 
+20
+What does the acronym NASA stand for?  
+a) National Aeronautics and Space Administration  
+b) National Air and Space Agency  
+c) North American Space Association  
+d) National Astronautical Space Agency  
+1 
+21
+Who is the author of the *Harry Potter* series?  
+a) J.R.R. Tolkien  
+b) J.K. Rowling  
+c) Suzanne Collins  
+d) George R.R. Martin  
+2 
+22
+What is the boiling point of water in Fahrenheit?  
+a) 212°F  
+b) 100°F  
+c) 180°F  
+d) 230°F  
+1 
+23
+Which gas do plants absorb from the atmosphere?  
+a) Oxygen  
+b) Carbon dioxide  
+c) Nitrogen  
+d) Helium  
+2 
+24
+What is the largest mammal on Earth?  
+a) African Elephant  
+b) Blue Whale  
+c) Giraffe  
+d) Polar Bear  
+2 
+25
+What is the name of the longest bone in the human body?  
+a) Femur  
+b) Tibia  
+c) Humerus  
+d) Radius  
+1 
+26
+Who was the first man to step on the Moon?  
+a) Neil Armstrong  
+b) Buzz Aldrin  
+c) Yuri Gagarin  
+d) Michael Collins  
+1 
+27
+Which continent is the Sahara Desert located on?  
+a) Asia  
+b) Africa  
+c) Australia  
+d) South America  
+2 
+28
+What is the largest organ in the human body?  
+a) Liver  
+b) Brain  
+c) Skin  
+d) Heart  
+3 
+29
+Which country invented pizza?  
+a) France  
+b) Greece  
+c) Italy  
+d) Spain  
+3 
+30
+What is the smallest unit of life?  
+a) Atom  
+b) Cell  
+c) Tissue  
+d) Molecule  
+2 
+31
+What is the national flower of Pakistan?  
+a) Jasmine  
+b) Rose  
+c) Sunflower  
+d) Tulip  
+1 
+32
+Who developed the theory of relativity?  
+a) Isaac Newton  
+b) Albert Einstein  
+c) Galileo Galilei  
+d) Nikola Tesla  
+2 
+33
+What is the capital of Australia?  
+a) Sydney  
+b) Melbourne  
+c) Canberra  
+d) Perth  
+3 
+34
+Which is the smallest planet in our solar system?  
+a) Mercury  
+b) Venus  
+c) Mars  
+d) Pluto  
+1 
+35
+What is the primary gas found in Earth's atmosphere?  
+a) Oxygen  
+b) Nitrogen  
+c) Carbon Dioxide  
+d) Argon  
+2 
+36
+What does RAM stand for in computing?  
+a) Random Access Memory  
+b) Read-Only Memory  
+c) Read Access Machine  
+d) Random Allocation Memory  
+1 
+37
+Who painted the ceiling of the Sistine Chapel?  
+a) Leonardo da Vinci  
+b) Raphael  
+c) Michelangelo  
+d) Donatello  
+3 
+38
+Which is the largest ocean in the world?  
+a) Atlantic Ocean  
+b) Indian Ocean  
+c) Pacific Ocean  
+d) Arctic Ocean  
+3 
+39
+What is the smallest prime number?  
+a) 0  
+b) 1  
+c) 2  
+d) 3  
+3 
+40
+What is the name of the scientist who introduced the three laws of motion?  
+a) Galileo  
+b) Newton  
+c) Einstein  
+d) Copernicus  
+2 
+41
+Which country gifted the Statue of Liberty to the USA?  
+a) Italy  
+b) France  
+c) Spain  
+d) Germany  
+2 
+42
+What is the term for animals that only eat plants?  
+a) Omnivores  
+b) Herbivores  
+c) Carnivores  
+d) Insectivores  
+2 
+43
+How many colors are in a rainbow?  
+a) 5  
+b) 6  
+c) 7  
+d) 8  
+3 
+44
+What is the process by which water changes from liquid to gas?  
+a) Freezing  
+b) Evaporation  
+c) Condensation  
+d) Sublimation  
+2 
+45
+Who is known as the Father of Computers?  
+a) Charles Babbage  
+b) Alan Turing  
+c) Bill Gates  
+d) Steve Jobs  
+1 
+46
+Which is the tallest mountain in the world?  
+a) K2  
+b) Mount Everest  
+c) Kangchenjunga  
+d) Lhotse  
+2 
+47
+What is the name of the closest star to Earth?  
+a) Proxima Centauri  
+b) Alpha Centauri  
+c) Sirius  
+d) Sun  
+4 
+48
+What is the largest internal organ in the human body?  
+a) Heart  
+b) Liver  
+c) Kidney  
+d) Lungs  
+2 
+49
+Which country is famous for the Eiffel Tower?  
+a) Spain  
+b) France  
+c) Germany  
+d) Italy  
+2 
+50
+What does HTTP stand for in website addresses?  
+a) HyperText Transfer Protocol  
+b) High Transfer Text Protocol  
+c) Hyper Transfer Text Path  
+d) HighText Transfer Path  
+1  

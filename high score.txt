@@ -1,0 +1,4 @@
+sami 30
+haroon 20
+1 40
+aaaa 0

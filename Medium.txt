@@ -1,0 +1,399 @@
+1
+What is the second largest planet in our solar system?
+a) Jupiter
+b) Saturn
+c) Neptune
+d) Uranus
+2
+
+2
+Who wrote 'Pride and Prejudice'?
+a) Emily Brontë
+b) Jane Austen
+c) George Eliot
+d) Mary Shelley
+2
+
+3
+What is the capital of Germany?
+a) Munich
+b) Berlin
+c) Frankfurt
+d) Hamburg
+2
+
+4
+Which element has the chemical symbol 'O'?
+a) Gold
+b) Oxygen
+c) Osmium
+d) Oganesson
+2
+
+5
+What year did the Titanic sink?
+a) 1905
+b) 1912
+c) 1918
+d) 1920
+2
+
+6
+What is the main ingredient in sushi?
+a) Rice
+b) Fish
+c) Seaweed
+d) Soy Sauce
+1
+
+7
+Who discovered gravity?
+a) Albert Einstein
+b) Isaac Newton
+c) Galileo Galilei
+d) Nicolaus Copernicus
+2
+
+8
+What is the smallest country in the world?
+a) Monaco
+b) Vatican City
+c) Malta
+d) Liechtenstein
+2
+
+9
+How many bones are in the adult human body?
+a) 200
+b) 206
+c) 210
+d) 216
+2
+
+10
+What is the primary ingredient in hummus?
+a) Lentils
+b) Chickpeas
+c) Beans
+d) Peas
+2
+
+11
+What is the largest desert in the world?
+a) Sahara
+b) Antarctic Desert
+c) Arabian Desert
+d) Gobi Desert
+2
+
+12
+Which language has the most native speakers worldwide?
+a) English
+b) Spanish
+c) Mandarin Chinese
+d) Hindi
+3
+
+13
+What is the currency of Japan?
+a) Won
+b) Yen
+c) Dollar
+d) Peso
+2
+
+14
+What does DNA stand for?
+a) Deoxyribonucleic Acid
+b) Dinucleic Acid
+c) Diphosphate Acid
+d) Deoxynucleic Acid
+1
+
+15
+Which continent has the most countries?
+a) Asia
+b) Africa
+c) Europe
+d) South America
+2
+
+16
+How many players are on a soccer team on the field?
+a) 9
+b) 10
+c) 11
+d) 12
+3
+
+17
+What is the hardest naturally occurring mineral?
+a) Quartz
+b) Diamond
+c) Topaz
+d) Corundum
+2
+
+18
+Which country is known for inventing paper?
+a) Egypt
+b) China
+c) India
+d) Greece
+2
+
+19
+What is the national sport of Canada?
+a) Ice Hockey
+b) Lacrosse
+c) Soccer
+d) Baseball
+1
+
+20
+How many colors are there in a standard pack of crayons?
+a) 6
+b) 8
+c) 12
+d) 24
+4
+
+21
+What is the primary gas in Earth's atmosphere?
+a) Oxygen
+b) Nitrogen
+c) Carbon Dioxide
+d) Hydrogen
+2
+
+22
+What is the capital of South Korea?
+a) Seoul
+b) Busan
+c) Incheon
+d) Daegu
+1
+
+23
+Which metal is liquid at room temperature?
+a) Mercury
+b) Lead
+c) Iron
+d) Silver
+1
+
+24
+What is the largest island in the world?
+a) Australia
+b) Greenland
+c) Madagascar
+d) Borneo
+2
+
+25
+Who painted 'The Starry Night'?
+a) Van Gogh
+b) Picasso
+c) Da Vinci
+d) Rembrandt
+1
+
+26
+Which river is the longest in the world?
+a) Amazon
+b) Nile
+c) Yangtze
+d) Mississippi
+2
+
+27
+How many time zones does Russia span?
+a) 10
+b) 11
+c) 12
+d) 13
+2
+
+28
+What is the capital of Brazil?
+a) Rio de Janeiro
+b) São Paulo
+c) Brasília
+d) Salvador
+3
+
+29
+Which is the largest bird in the world?
+a) Eagle
+b) Ostrich
+c) Albatross
+d) Penguin
+2
+
+30
+What is the name of the first satellite in space?
+a) Apollo
+b) Sputnik
+c) Voyager
+d) Hubble
+2
+
+31
+What is the freezing point of water in Fahrenheit?
+a) 0°F
+b) 32°F
+c) 100°F
+d) 212°F
+2
+
+32
+Who discovered electricity?
+a) Thomas Edison
+b) Nikola Tesla
+c) Benjamin Franklin
+d) Alexander Volta
+3
+
+33
+Which is the smallest bone in the human body?
+a) Stapes
+b) Femur
+c) Phalanges
+d) Radius
+1
+
+34
+What is the name of the molten rock erupted by volcanoes?
+a) Magma
+b) Lava
+c) Basalt
+d) Obsidian
+2
+
+35
+Which planet is closest to the sun?
+a) Mercury
+b) Venus
+c) Earth
+d) Mars
+1
+
+36
+How many planets are in the solar system?
+a) 7
+b) 8
+c) 9
+d) 10
+2
+
+37
+What does CPU stand for?
+a) Central Processing Unit
+b) Computer Processing Unit
+c) Central Programming Unit
+d) Core Processing Unit
+1
+
+38
+Who wrote 'To Kill a Mockingbird'?
+a) Mark Twain
+b) Harper Lee
+c) Ernest Hemingway
+d) F. Scott Fitzgerald
+2
+
+39
+What is the square root of 81?
+a) 8
+b) 9
+c) 10
+d) 11
+2
+
+40
+How many hearts does an octopus have?
+a) 1
+b) 2
+c) 3
+d) 4
+3
+
+41
+What is the primary ingredient in chocolate?
+a) Cocoa Beans
+b) Coffee Beans
+c) Sugar
+d) Milk
+1
+
+42
+What year did World War I begin?
+a) 1910
+b) 1914
+c) 1918
+d) 1920
+2
+
+43
+What is the term for a baby goat?
+a) Cub
+b) Kid
+c) Calf
+d) Fawn
+2
+
+44
+What is the most common blood type?
+a) A
+b) B
+c) AB
+d) O
+4
+
+45
+What is the largest animal ever to live on Earth?
+a) African Elephant
+b) Blue Whale
+c) Megalodon
+d) Tyrannosaurus Rex
+2
+
+46
+Which element has the atomic number 1?
+a) Helium
+b) Hydrogen
+c) Lithium
+d) Oxygen
+2
+
+47
+What is the most spoken language in Africa?
+a) Arabic
+b) Swahili
+c) Yoruba
+d) Amharic
+2
+
+48
+How many sides does a hexagon have?
+a) 5
+b) 6
+c) 7
+d) 8
+2
+
+49
+Who was the first woman to win a Nobel Prize?
+a) Marie Curie
+b) Rosalind Franklin
+c) Ada Lovelace
+d) Jane Goodall
+1
+
+50
+What is the chemical formula for water?
+a) CO2
+b) H2O
+c) O2
+d) CH4
+2
